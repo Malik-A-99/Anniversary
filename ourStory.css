@@ -1,0 +1,62 @@
+body {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), 
+    url('images/Thierry.png');
+    background-repeat: no-repeat;
+    min-height: 100vh;
+    background-position: center;
+    font-size: xx-large;
+    background-size: cover;
+    background-attachment: fixed;
+    background-color: black;
+}
+
+.message {
+    color: white;
+    font-size: 16px;
+    text-align: center;
+}
+
+.button-container {
+    display: block;
+    transform: translate(0%, 50%);
+    text-align: center;
+}
+
+.button-container button {
+  /* Transparency & Background blur */
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px); /* Safari support */
+  
+  /* Glass border and shape */
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 12px;
+  
+  /* Text styling */
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  
+  /* Sizing & spacing */
+  padding: 14px 32px;
+  cursor: pointer;
+  
+  /* Smooth transition for hover effects */
+  transition: all 0.1s ease;
+  
+  /* Subtle shadow to separate from background image */
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+}
+
+/* 3. Hover & Active States */
+.button-container button:hover {
+  background: rgba(255, 255, 255, 0.25);
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.2);
+  transform: translateY(-2px); /* Slight lift effect */
+}
+
+.button-container button:active {
+  transform: translateY(0); /* Pushes down when clicked */
+}

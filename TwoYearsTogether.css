@@ -1,0 +1,51 @@
+body {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), 
+    url('images/Collage.png');
+    background-repeat: no-repeat;
+    min-height: 100vh;
+    background-position: center;
+    font-size: xx-large;
+    background-size: contain;
+    background-attachment: fixed;
+    background-color: black;
+}
+
+.message {
+    color: white;
+    font-size: 16px;
+    text-align: center;
+    display: flex;
+    flex-direction: column; /* Stacks the <p> tags vertically */
+    align-items: center;
+    justify-content: center;
+    gap: 400px;              /* Exact space between each line */
+    min-height: 100vh;
+    margin: 0;
+}
+
+p {
+  /* Transparency & Background blur */
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px); /* Safari support */
+  
+  /* Glass border and shape */
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 12px;
+  
+  /* Text styling */
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  
+  /* Sizing & spacing */
+  padding: 14px 32px;
+  cursor: pointer;
+  
+  /* Smooth transition for hover effects */
+  transition: all 0.1s ease;
+  
+  /* Subtle shadow to separate from background image */
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+}
